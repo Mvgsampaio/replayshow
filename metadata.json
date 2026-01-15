@@ -1,0 +1,8 @@
+{
+  "name": "ReplayShow",
+  "description": "Um aplicativo premium para captura de replays de lances esportivos em tempo real, com suporte a múltiplas câmeras e buffer de gravação de 60 segundos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
